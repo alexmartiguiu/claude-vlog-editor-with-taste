@@ -1,0 +1,9 @@
+node_modules
+out
+work/audio
+work/frames
+work/sheets
+work/tmp
+work/bundle
+remotion/public/clips
+.env

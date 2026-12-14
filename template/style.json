@@ -1,0 +1,11 @@
+{
+ "fps": 30, "width": 1920, "height": 1080,
+ "vertical_clips": "crop",
+ "cutting": {"max_silence": 0.8, "pad_after": 0.2, "pad_before": 0.12},
+ "subtitles": {"enabled": true, "font": "system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif", "size": 48, "weight": 600, "color": "#FFFFFF", "outline": "#000000", "outline_width": 6,
+               "box": null, "bottom": 70, "max_chars": 42, "max_seconds": 4.5, "second_language": false, "second_size": 38, "second_color": "#FFFFFF"},
+ "overlays": {"font": "system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif", "text_color": "#FFFFFF", "text_size": 46, "text_box": "rgba(0,0,0,0.55)",
+              "card_color": "#FFFFFF", "card_text": "#1A1A1A", "radius": 12, "shadow": true, "margin": 60, "hold": 3.5, "enter": "fade", "enter_seconds": 0.25, "sound": null},
+ "audio": {"clip_lufs": -20, "master_lufs": -14, "music_under_talk": 0.1, "music_alone": 0.55, "music_over_ambient": 0.25, "ambient": 0.6,
+           "rise": 0.7, "duck": 1.2, "crossfade": 2.5, "fade_in": 1.0, "fade_out": 2.5, "effects": 0.5, "beat_snap": true}
+}
