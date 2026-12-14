@@ -1,5 +1,7 @@
 # Claude vlog editor, with taste
 
+[![The method: clips, words and frames, the edit, watching, the film](docs/ONEPAGER.png)](docs/ONEPAGER.pdf)
+
 Give Claude a folder of raw clips. It listens to them, looks at them, proposes a cut, and builds it with you: silences out,
 music that steps back when someone talks, subtitles, and the photo appearing at the moment you say "here is the photo".
 
@@ -8,7 +10,7 @@ It edits by writing a short text file, so any change is one sentence away: "shor
 **The taste is yours.** Claude first asks how you want your video to look and sound, writes it down, and follows it. Where you have no
 preference, it uses a short list of things that tend to look good, and it learns from every correction.
 
-- **[The method in one picture](docs/ONEPAGER.pdf)** and **[what good looks like](docs/TASTE.pdf)**: two pages of sketches, also below
+- **[The method in one picture](docs/ONEPAGER.pdf)** and **[what good looks like](docs/TASTE.pdf)**: two pages of sketches
 - **[GUIDE.md](GUIDE.md)**: the method explained. Useful even if you use other tools
 - **SKILL.md, scripts/, template/**: the part Claude Code uses
 
@@ -46,8 +48,6 @@ Your key is read from the `GEMINI_API_KEY` environment variable. Do not write it
 - The final export needs a few GB of free space and can take longer than the video itself.
 - Licence: [MIT](LICENSE). Use it, change it, share it.
 
-## In pictures
-
-[![The method: clips, words and frames, the edit, watching, the film](docs/ONEPAGER.png)](docs/ONEPAGER.pdf)
+## What good looks like
 
 [![What good looks like: thirteen weak and better pairs](docs/TASTE.png)](docs/TASTE.pdf)
